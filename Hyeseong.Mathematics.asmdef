@@ -1,0 +1,16 @@
+{
+    "name": "Hyeseong.Mathematics",
+    "rootNamespace": "Hyeseong.Mathematics",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "com.hyeseong.mathematics",
+  "displayName": "Hyeseong.Mathematics",
+  "version": "1.0.0",
+  "description": "",
+  "dependencies": {
+  },
+  "author": {
+    "name": "hyeseong1835",
+    "url": "https://github.com/hyeseong1835",
+    "email": "hyeseong1835@gmail.com"
+  }
+}
